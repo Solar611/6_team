@@ -1,0 +1,10 @@
+export const COLORS = {
+  BLACK_BG: '#0B0F14',
+  BLACK_CARD: '#111827',
+
+  LIME_MAIN: '#22C55E',
+  LIME_SOFT: '#4ADE80',
+
+  WHITE_TEXT: '#E5E7EB',
+  GRAY_TEXT: '#9CA3AF',
+};
